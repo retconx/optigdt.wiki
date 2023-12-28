@@ -3,7 +3,7 @@
 Verzeichnis, in dem die für die Optimierungsvorgänge erforderlichen Templates gespeichert werden.
 
 ## Verzögerung bis zur Bearbeitung [Sekunden]
-Sobald eine neue GDT-Datei im OptiGDT-Import/ -überwachungsverzeichnis gespeichert wird, versucht OptiGDT diese einzulesen. Handelt es sich um eine umfangreichere Datei, kann es zu einem Ein-/ Ausgabekonflikt kommen, da OptiGDT versucht, die nicht vollständig gespeicherte Datei einzulesen. Um diesen Konflikt zu vermeiden, ist das Einhalten einer Wartezeit von zwei bis drei Sekunden sinnvoll, bevor die Bearbeitung durch OptiGDT beginnt.
+Sobald eine neue GDT-Datei im OptiGDT-Import/ -überwachungsverzeichnis gespeichert wird, versucht OptiGDT diese einzulesen und zu bearbeiten. Handelt es sich um eine umfangreichere Datei, kann es zu einem Ein-/ Ausgabekonflikt kommen, da OptiGDT versucht, die nicht vollständig gespeicherte Datei einzulesen. Um diesen Konflikt zu vermeiden, ist das Einhalten einer Wartezeit von zwei bis drei Sekunden sinnvoll, bevor die Bearbeitung durch OptiGDT beginnt.
 
 # Test ändern/entfernen, Befund aus Text
 ## Maximale Anzahl Eindeutigkeitskriterien
