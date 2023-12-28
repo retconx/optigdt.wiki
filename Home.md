@@ -5,6 +5,7 @@ OptiGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Opt
 Folgt demnächst...
 
 <br />_Screenshots_:
+
 ![Unbenannt](https://github.com/retconx/optigdt/assets/97043467/7a9b85bc-4916-4c6b-9a38-552918c2be1c)
 
 
