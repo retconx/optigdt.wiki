@@ -9,3 +9,5 @@
 * [GDT-Einstellungen](https://github.com/retconx/optigdt/wiki/GDT%E2%80%90Einstellungen)
 
 * [LANR/Lizenzschlüssel](https://github.com/retconx/optigdt/wiki/LANR-Lizenzschlüssel)
+
+* [Anwendung](https://github.com/retconx/optigdt/wiki/Anwendung)
