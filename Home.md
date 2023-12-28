@@ -1,4 +1,4 @@
-**Willkommen im DosisGDT Wiki**
+**Willkommen im OptiGDT Wiki**
 
 OptiGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Optimierung von GDT-Dateien vor der Übertragung in das Praxisverwaltungssystem.
 <br />_Kurzbeschreibung:_ 
