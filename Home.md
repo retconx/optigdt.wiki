@@ -8,7 +8,7 @@ OptiGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Opt
 * Übertragung von nicht relevanten in der Karteikarte nicht benötigten Messwerten
 
 OptiGDT "fängt" von exernen Geräten erzeugte GDT-Dateien vor dem Import ins Praxisverwaltungssystem "ab", bearbeitet diese nach individuellen Vorgaben und leitet sie anschließend an das Praxisverwaltungssystem weiter. Ferner bietet OptiGDT die Möglichkeit, beliebige Messergebnisse in individueller Zusammenstellung in einer neu erzeugten Befundzeile zusammenzufassen.
-<br />Als Bearbeitungs-/ Optimierungsanleitung verwendet OptiGDT im Templateverzeichnis abgelegte .ogt-Dateien. Diese werden zuvor in einem einmaligen Vorgang im OptiGDT-Editor für beliebige von externen Geräten erzeugte GDT-Dateien erzeugt und im Templateverzeichnis gespeichert. Auf diese Weise besteht die Möglichkeit, für jedes externe Gerät bzw. die jeweils davon erzeugte GDT-Datei ein Template zu erstellen.
+<br />Als Bearbeitungs-/ Optimierungsanleitung verwendet OptiGDT in einem Templateverzeichnis abgelegte .ogt-Dateien. Diese werden zuvor in einem einmaligen Vorgang im OptiGDT-Editor für beliebige von externen Geräten erzeugte GDT-Dateien erzeugt und im Templateverzeichnis gespeichert. Auf diese Weise besteht die Möglichkeit, für jedes externe Gerät bzw. die jeweils davon erzeugte GDT-Datei ein Template zu erstellen.
 <br />**Hinweis: OptiGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
 
 <br />_Screenshots_:
