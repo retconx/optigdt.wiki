@@ -16,7 +16,7 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann DosisGDT als ausführbare Datei "optigdt" gestartet werden.
+tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann OptiGDT als ausführbare Datei "optigdt" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
