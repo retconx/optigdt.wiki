@@ -7,3 +7,5 @@
 * [Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs%E2%80%90Einstellungen)
 
 * [GDT-Einstellungen](https://github.com/retconx/optigdt/wiki/GDT%E2%80%90Einstellungen)
+
+* [LANR/Lizenzschlüssel](https://github.com/retconx/optigdt/wiki/LANR-Lizenzschlüssel)
