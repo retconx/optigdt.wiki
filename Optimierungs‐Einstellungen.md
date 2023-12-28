@@ -1,7 +1,7 @@
 # Templates
 ## Standard-Verzeichnis
 
-## Verzögerung bis zur Bearbeitung
+## Verzögerung bis zur Bearbeitung [Sekunden]
 
 # Test ändern/entfernen, Befund aus Text
 ## Maximale Anzahl Eindeutigkeitskriterien
