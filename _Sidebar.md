@@ -4,4 +4,4 @@
 
 * [Download und Einrichtung](https://github.com/retconx/optigdt/wiki/Download-und-Einrichtung)
 
-* [Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs-Einstellungen)
+* [Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs%E2%80%90Einstellungen)
