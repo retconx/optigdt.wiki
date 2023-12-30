@@ -19,7 +19,7 @@ Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der 
 
 ![Screenshot 2023-12-30 231056](https://github.com/retconx/optigdt/assets/97043467/9cb4ebfe-3056-434e-9003-9c8274064c9f)
 
-Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen (durch Setzen eines Häkchens bei _Alle Zeilen_) einer Feldkennung entfernt. In der bearbeiteten GDT-Datei wird der Inhalt einer entfernten Zeilen durchgestrichen dargestellt.
+Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (durch Setzen eines Häkchens bei _Alle Zeilen_) entfernt. In der bearbeiteten GDT-Datei wird der Inhalt einer entfernten Zeilen durchgestrichen dargestellt.
 
 ![Screenshot 2023-12-30 231252](https://github.com/retconx/optigdt/assets/97043467/6c018737-4717-40c9-adad-ef228e8643e3)
 
