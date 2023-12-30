@@ -5,6 +5,13 @@ Diese Seite befindet sich im Aufbau…
 Vor der eigentlichen Nutzung von OptiGDT müssen die Templates für die zukünftig zu optimierenden GDT-Dateien erstellt werden.
 ## 1. Öffnen der GDT-Darei
 Über den Menüpunkt _GDT-Datei -> Öffnen_ wird die zu bearbeitende GDT-Datei geladen und im OptiGDT-Hauptfenster geöffnet. Die GDT-Datei erscheint doppelt in zwei Listen. Die linke Liste enthält die unveränderte Original-Datei und dient dem Vergleich mit der in der linken Liste dargestellten bearbeiteten Datei.
+## 2. Bearbeiten der GDT-Datei
+Über das Menü _Optimierung_ oder die Optimierungs-Buttons ganz rechts stehen die folgenden Optimierungen zur Verfügung:
+### a. Zeile hinzufügen
+Der GDT-Datei wird eine Zeile hinzugefügt. Nach Angabe der Feldkennung kann der Inhalt festgelegt werden. Dieser kann entweder ein beliebiger feststehender Text oder der Inhalt einer anderen in der GDT-Datei vorkommender Inhalt sein. Letzteres wird in OptiGDT als _Variable_ bezeichnet.
+
+![Screenshot 2023-12-30 223032](https://github.com/retconx/optigdt/assets/97043467/4b972160-c4a6-4c10-bc56-d638a8094a9d)
+
 
 Die Arbeitsweise von OptiGDT lässt sich in vier Schritte unterteilen:
 1. Überwachung des OptiGDT-Importverzeichnisses hinsichtlich eintreffender GDT-Dateien
