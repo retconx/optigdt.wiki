@@ -27,8 +27,10 @@ Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (
 
 ![Screenshot 2023-12-30 232442](https://github.com/retconx/optigdt/assets/97043467/0559cf0f-d913-4faa-8d61-e0205b971322)
 
+Vorher:
 ![Screenshot 2023-12-30 232903](https://github.com/retconx/optigdt/assets/97043467/6ed46370-aea4-4701-bf85-821819d9f724)
 
+Nachher:
 ![Screenshot 2023-12-30 232527](https://github.com/retconx/optigdt/assets/97043467/1bce7be7-1682-4366-8347-34d56f79ade9)
 
 
