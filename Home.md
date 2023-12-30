@@ -12,7 +12,7 @@ OptiGDT "fängt" von exernen Geräten erzeugte GDT-Dateien vor dem Import ins Pr
 
 ![IMG_0877](https://github.com/retconx/optigdt/assets/97043467/0e18b70e-9b72-489b-9fe4-08fc2ef984e2)
 
-<br />**Hinweis: OptiGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
+**Hinweis: OptiGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
 
 <br />_Screenshots_:
 
