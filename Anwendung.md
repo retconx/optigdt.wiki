@@ -13,7 +13,7 @@ Vor der eigentlichen Nutzung von OptiGDT müssen die Templates für die zukünft
 
 Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der Feldkennung kann der Inhalt festgelegt werden. Dieser kann entweder ein beliebiger feststehender Text oder der variable Inhalt einer anderen in der GDT-Datei vorkommenden Zeile sein. Letzteres wird in OptiGDT als _Variable_ bezeichnet. Über das Auswahlfeld _Verfügbare Feldkennungen/Inhalte_ kann eine Zeile der GDT-Datei ausgewählt werden, deren Inhalt als Text (_Button T_) oder Variable (_Button V_) in den Inhaltstext an beliebiger Position eingefügt werden kann. Eine Variable wird in der Form ${FKxxxx} eingetragen. Nach Klick auf _Ok_ erscheint die hinzugefügte Zeile am Ende der bearbeiteten GDT-Datei farblich hinterlegt.
 
-![Screenshot 2023-12-30 230226](https://github.com/retconx/optigdt/assets/97043467/7c2dd3f9-70af-4468-8970-57a8b49d165b)
+![Screenshot 2023-12-30 231715](https://github.com/retconx/optigdt/assets/97043467/31f8812e-50e5-40d0-bcc0-c59ab48209a1)
 
 ### b. Zeile entfernen
 
