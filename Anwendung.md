@@ -16,7 +16,13 @@ Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der 
 ![Screenshot 2023-12-30 230226](https://github.com/retconx/optigdt/assets/97043467/7c2dd3f9-70af-4468-8970-57a8b49d165b)
 
 ### b. Zeile entfernen
-Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung entfernt.
+
+![Screenshot 2023-12-30 231056](https://github.com/retconx/optigdt/assets/97043467/9cb4ebfe-3056-434e-9003-9c8274064c9f)
+
+Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen (durch Setzen eines Häkchens bei _Alle Zeilen_) einer Feldkennung entfernt. In der bearbeiteten GDT-Datei wird eine entfernte Zeilen durchgestrichen dargestellt.
+
+![Screenshot 2023-12-30 231252](https://github.com/retconx/optigdt/assets/97043467/6c018737-4717-40c9-adad-ef228e8643e3)
+
 
 Die Arbeitsweise von OptiGDT lässt sich in vier Schritte unterteilen:
 1. Überwachung des OptiGDT-Importverzeichnisses hinsichtlich eintreffender GDT-Dateien
