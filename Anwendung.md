@@ -72,8 +72,14 @@ Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. E
 Bearbeitet:
 <br />![Screenshot 2023-12-31 091603](https://github.com/retconx/optigdt/assets/97043467/81354a40-8f82-4264-aa32-c43b7dbddafd)
 
+Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann.
+
 ## 1. Speichern des Templates
-Durch Auswahl des Menüpunkts _Template -> Speichern_ werden sämtliche Optimierungen in einem Template (XML-Datei mit der Dateiendung .ogt) im Standard-Templateverzeichnis gespeichert. Dieses Verzeichnis muss zuvor in den Optimierungseinstellungen festgelegt werden.
+Durch Auswahl des Menüpunkts _Template -> Speichern_ werden sämtliche Optimierungen in einem Template (XML-Datei mit der Dateiendung .ogt) im Standard-Templateverzeichnis gespeichert. Dieses Verzeichnis muss zuvor in den[Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs%E2%80%90Einstellungen) festgelegt werden. Vor dem Speichern müssen im unteren Bereich des OptiGDT-Fensters die _Template-Infos_ ausgefüllt bzw. vervollständigt werden:
+* Name: Eindeutiger Name, der das Template beschreibt (z. B. Ruhe-EKG oder ergometrie). Unter diesem Namen wird das Template im Standard-Templateverzeichnis gespeichert (Ruhe-EKG.ogt bzw. ergometrie.ogt).
+
+<br />Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ geladen werden. Zuvor muss die dazu passende GDT-Datei geöffnet werden. Auf diese Weise können Templates jederzeit angepasst werden.
+<br /> Über den Menü
 # B. Nutzung der GDT-Verzeichnisüberwachung
 
 Die Arbeitsweise von OptiGDT zur GDT-Dateioptimierung lässt sich in vier Schritte unterteilen:
