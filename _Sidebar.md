@@ -14,4 +14,4 @@
 
 * [Technische Details](https://github.com/retconx/optigdt/wiki/Technische-Details)
 
-* [Updates](https://github.com/retconx/optigdt/wiki/Updates)
+* [Update](https://github.com/retconx/optigdt/wiki/Update)
