@@ -80,7 +80,8 @@ Durch Auswahl des Menüpunkts _Template -> Speichern_ werden sämtliche Optimier
 * Gerätespezifisches Kennfeld: Das in der GDT-Schnittstellenbeschreibung definierte Kennfeld wird automatisch aus der geöffneten GDT-Datei übernommen (z. B. EKG01 für Ruhe-EKG).
 * GDT-ID: Die in der GDT-Datei angegebene Geräte-ID (Feldkennung 8316) wird automatisch aus der geöffneten GDT-Datei übernommen.
 * GDT-Dateiname: Der vom externen Gerät erzeugte Name der exportierten GDT-Datei wird automatisch übernommen.
-* Exportverzeichnis: Hier ist über den Button _…_ das Verzeichnis auszuwählen, in das OptiGDT die GDT-Datei nach Anwendung des Optimierungs-Templates (die optimierte Version der GDT-Datei) speichern wird. Dieses Verzeichnis muss dem **Importverzeichnis des entsprechenden externen Gerätes in den GDT-Einstellungen des Praxisverwaltungssystems** entsprechen.
+* Exportverzeichnis: Hier ist über den Button _…_ das Verzeichnis auszuwählen, in das OptiGDT die GDT-Datei nach Anwendung des Optimierungs-Templates (die optimierte Version der GDT-Datei) speichern wird. Dieses Verzeichnis muss mit dem **Importverzeichnis des entsprechenden externen Gerätes in den GDT-Einstellungen des Praxisverwaltungssystems** übereinstimmen.
+Durch setzen der Häkchen bei _PR_ („prüfungsrelevant“) wird festgelegt, ob eine Übereinstimmung des gerätespezifischen Kennfelds und/oder der GDT-ID der im Importverzeichnis erkannten GDT-Datei vor Anwendung des Templates vorausgesetzt wird. Hierdurch wird die Sicherheit erhöht, dass das richtige Template angewendet wird. Zu beachten ist, dass nicht alle GDT-Dateien eine GDT-ID enthalten. Eine Übereinstimmung des GDT-Dateinamens wird in jedem Fall vorausgesetzt.
 
 <br />Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ geladen werden. Zuvor muss die dazu passende GDT-Datei geöffnet werden. Auf diese Weise können Templates jederzeit angepasst werden.
 <br /> Über den Menü
