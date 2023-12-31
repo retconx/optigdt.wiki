@@ -77,6 +77,10 @@ Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bear
 ## 1. Speichern des Templates
 Durch Auswahl des Menüpunkts _Template -> Speichern_ werden sämtliche Optimierungen in einem Template (XML-Datei mit der Dateiendung .ogt) im Standard-Templateverzeichnis gespeichert. Dieses Verzeichnis muss zuvor in den [Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs%E2%80%90Einstellungen) festgelegt werden. Vor dem Speichern müssen im unteren Bereich des OptiGDT-Fensters die _Template-Infos_ ausgefüllt bzw. vervollständigt werden:
 * Name: Eindeutiger Name, der das Template beschreibt (z. B. Ruhe-EKG oder ergometrie). Unter diesem Namen wird das Template im Standard-Templateverzeichnis gespeichert (Ruhe-EKG.ogt bzw. ergometrie.ogt).
+* Gerätespezifisches Kennfeld: Das in der GDT-Schnittstellenbeschreibung definierte Kennfeld wird automatisch aus der geöffneten GDT-Datei übernommen (z. B. EKG01 für Ruhe-EKG).
+* GDT-ID: Die in der GDT-Datei angegebene Geräte-ID (Feldkennung 8316) wird automatisch aus der geöffneten GDT-Datei übernommen.
+* GDT-Dateiname: Der vom externen Gerät erzeugte Name der exportierten GDT-Datei wird automatisch übernommen.
+* Exportverzeichnis: Hier ist über den Button _…_ das Verzeichnis auszuwählen, in das OptiGDT die GDT-Datei nach Anwendung des Optimierungs-Templates (die optimierte Version der GDT-Datei) speichern wird. Diese Verzeichnis muss dem **Importverzeichnis des entsprechenden externen Gerätes in den GDT-Einstellungen des Praxisverwaltungssystems** entsprechen.
 
 <br />Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ geladen werden. Zuvor muss die dazu passende GDT-Datei geöffnet werden. Auf diese Weise können Templates jederzeit angepasst werden.
 <br /> Über den Menü
