@@ -11,3 +11,5 @@
 * [LANR/Lizenzschlüssel](https://github.com/retconx/optigdt/wiki/LANR-Lizenzschlüssel)
 
 * [Anwendung](https://github.com/retconx/optigdt/wiki/Anwendung)
+
+* [Anwendung](https://github.com/retconx/optigdt/wiki/Techische-Details)
