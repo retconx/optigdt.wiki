@@ -4,7 +4,7 @@
 # A. Template-Erstellung
 Vor der eigentlichen Nutzung von OptiGDT müssen die Templates (Optimierungs-„Anleitungen“) für die zukünftig zu optimierenden GDT-Dateien erstellt werden.
 ## 1. Öffnen der GDT-Datei
-Über den Menüpunkt _GDT-Datei -> Öffnen_ wird die zu bearbeitende GDT-Datei geladen und im OptiGDT-Hauptfenster geöffnet. Die GDT-Datei erscheint doppelt in zwei Listen. Die linke Liste enthält die unveränderte Original-Datei und dient dem Vergleich mit der in der linken Liste dargestellten bearbeiteten Datei.
+Über den Menüpunkt _GDT-Datei -> Öffnen_ wird die zu bearbeitende GDT-Datei geladen und im OptiGDT-Hauptfenster geöffnet. Die GDT-Datei erscheint doppelt in zwei Listen. Die linke Liste enthält die unveränderte Original-Datei und dient dem Vergleich mit der in der linken Liste dargestellten bearbeiteten Datei. Zu beachten ist, dass ausschließlich Dateien mit der Endung .gdt geöffnet werden können. Gegebenenfalls muss dies in den GDT-Einstellungen des jeweiligen externen Gerätes festgelegt werden.
 ## 2. Bearbeiten der GDT-Datei
 Über das Menü _Optimierung_ oder die Optimierungs-Buttons ganz rechts stehen die folgenden Optimierungen zur Verfügung:
 ### a. Zeile hinzufügen
@@ -99,4 +99,5 @@ Die Arbeitsweise von OptiGDT zur GDT-Dateioptimierung lässt sich in vier Schrit
 3. Bearbeitung/Optimierung der GDT-Datei durch Anwendung des Templates
 4. Speichern der bearbeiteten GDT-Datei in das Importverzeichnis des Praxisverwaltungssystems
 
-Durch Klick auf den Button _Verzeichnisüberwachung starten_ ka 
+Durch Klick auf den Button _Verzeichnisüberwachung starten_ wird OptiGDGT „scharf geschaltet“ und überwacht nun das Importverzeichnis auf neu eintreffende GDT-Dateien. Befinden sich noch GDT-Dateien im Importverzeichnis, kann ausgewählt werden, ob diese bearbeitet werden oder gelöscht werden sollen. Die Größe des OptiGDT-Fenster wird automatisch minimiert.
+<br />Durch Klick auf den Button _Verzeichnisüberwachung anhalten_ wird die Verzeichnisüberwachung gestoppt und es können beispielsweise Template-Anpassungen oder die Erstellung neuer Templates erfolgen.
