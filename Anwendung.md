@@ -81,10 +81,16 @@ Durch Auswahl des Menüpunkts _Template -> Speichern_ werden sämtliche Optimier
 * GDT-ID: Die in der GDT-Datei angegebene Geräte-ID (Feldkennung 8316) wird automatisch aus der geöffneten GDT-Datei übernommen.
 * GDT-Dateiname: Der vom externen Gerät erzeugte Name der exportierten GDT-Datei wird automatisch übernommen.
 * Exportverzeichnis: Hier ist über den Button _…_ das Verzeichnis auszuwählen, in das OptiGDT die GDT-Datei nach Anwendung des Optimierungs-Templates (die optimierte Version der GDT-Datei) speichern wird. Dieses Verzeichnis muss mit dem **Importverzeichnis des entsprechenden externen Gerätes in den GDT-Einstellungen des Praxisverwaltungssystems** übereinstimmen.
-* Festsezten der Prüfungsrelevanz: Durch setzen der Häkchen bei _PR_ („PrüfungsRelevant“) wird festgelegt, ob eine Übereinstimmung des gerätespezifischen Kennfelds und/oder der GDT-ID der im Importverzeichnis erkannten GDT-Datei vor Anwendung des Templates vorausgesetzt wird. Hierdurch wird die Sicherheit erhöht, dass das richtige Template angewendet wird. Zu beachten ist, dass nicht alle GDT-Dateien eine GDT-ID enthalten. Eine Übereinstimmung des GDT-Dateinamens wird in jedem Fall vorausgesetzt.
+* Festlegung der Prüfungsrelevanz: Durch setzen der Häkchen bei _PR_ („PrüfungsRelevant“) wird festgelegt, ob eine Übereinstimmung des gerätespezifischen Kennfelds und/oder der GDT-ID der im Importverzeichnis erkannten GDT-Datei vor Anwendung des Templates vorausgesetzt wird. Hierdurch wird die Sicherheit erhöht, dass das richtige Template angewendet wird. Zu beachten ist, dass nicht alle GDT-Dateien eine GDT-ID enthalten. Eine Übereinstimmung des GDT-Dateinamens wird in jedem Fall vorausgesetzt.
 
-<br />Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ geladen werden. Zuvor muss die dazu passende GDT-Datei geöffnet werden. Auf diese Weise können Templates jederzeit angepasst werden.
-<br /> Über den Menü
+Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ geladen werden. Zuvor muss die dazu passende GDT-Datei geöffnet werden. Auf diese Weise können Templates jederzeit angepasst werden.
+<br /> Über den Menüpunkt _Templates_ - _Templates verwalten_ werden alle bisher im Standard-Templateverzeichnis abgelegten Templates angezeigt.
+
+![Screenshot 2023-12-31 125427](https://github.com/retconx/optigdt/assets/97043467/8b11ce8c-7f88-488e-a89a-51f62a8b7cd9)
+
+Name, GDT-ID, gerätespezifisches Kennfeld, GDT-ID, GDT-Dateiname und Exportverzeichnis können hier entsprechend angepasst werden. Zu beachten ist, dass sich Änderungen auf die Erkennung von GDT-Dateien und deren Optimierung bzw. die Auswahl des richtigen Templates auswirken können.
+<br /> Durch Setzen eines Häkchens unter dem Papierkorb-Symbol kann ein Template endgültig aus dem Standard-Templateverzeichnis gelöscht werden.
+
 # B. Nutzung der GDT-Verzeichnisüberwachung
 
 Die Arbeitsweise von OptiGDT zur GDT-Dateioptimierung lässt sich in vier Schritte unterteilen:
