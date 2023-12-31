@@ -18,4 +18,4 @@
 
 * [Deinstallation](https://github.com/retconx/optigdt/wiki/Deinstallation)
 
-* [Kosten](https://github.com/retconx/optigdt/wiki/Kosten
+* [Kosten](https://github.com/retconx/optigdt/wiki/Kosten)
