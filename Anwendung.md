@@ -1,6 +1,3 @@
-**Diese Seite befindet sich im Aufbau…**
-
-
 # A. Template-Erstellung
 Vor der eigentlichen Nutzung von OptiGDT müssen die Templates (Optimierungs-„Anleitungen“) für die zukünftig zu optimierenden GDT-Dateien erstellt werden.
 ## 1. Öffnen der GDT-Datei
