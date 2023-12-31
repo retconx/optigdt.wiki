@@ -57,7 +57,7 @@ Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) 
 
 Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeugt werden, die beliebige in der GDT-Datei vorkommende Testergebnisse (Feldkennungen 8420) enthält.
 <br /> In einem ersten Schritt werden zunächst unter _Testübernahme definieren_ - _Eindeutigkeitskriterien_ für einen Test, dessen Ergebnis in die Befundzeile übernommen werden soll, Eindeutigkeitskriterien festgelegt (wie unter _c. Test ändern_ beschrieben). Anschließend werden unter _Platzhalter_ die Feldkennung des Testinhalts (in der Regel 8420 für das Test-Ergebnis) sowie ein Platzhalter, der für den Inhalt dieser Feldkennung steht, angegeben. Durch den Button _Den Testübernahmen hinzufügen_ wird dieser Platzhalter dem Listenfeld _Testübernahmen_ hinzugefügt. Eine solche Testübernahme kann beliebig oft erfolgen. Zu beachten ist, dass die Platzhalter-Bezeichnungen eindeutig sein müssen.
-<br />Im zweiten Schritt wird unter _Befundzeile_ der gewünschte Befundtext eingetragen. Die zuvor definierten Testübernahme-Platzhalter können durch Klick auf den Button _Testübernahme einfügen_ in der Form _${&#lt;Platzhalter-Bezeichnung&#gt;}_ an die aktuelle Cursorposition übernommen werden.
+<br />Im zweiten Schritt wird unter _Befundzeile_ der gewünschte Befundtext eingetragen. Die zuvor definierten Testübernahme-Platzhalter können durch Klick auf den Button _Testübernahme einfügen_ in der Form _${&lt;Platzhalter-Bezeichnung&gt;}_ an die aktuelle Cursorposition übernommen werden.
 
 ![Screenshot 2023-12-31 084656](https://github.com/retconx/optigdt/assets/97043467/e447d901-bb8a-4392-a265-f57f505440aa)
 
