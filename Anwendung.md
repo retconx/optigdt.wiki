@@ -1,4 +1,4 @@
-Diese Seite befindet sich im Aufbau…
+**Diese Seite befindet sich im Aufbau…**
 
 
 # Template-Erstellung
