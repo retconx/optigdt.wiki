@@ -92,7 +92,7 @@ Name, GDT-ID, gerätespezifisches Kennfeld, GDT-ID, GDT-Dateiname und Exportverz
 
 Die Arbeitsweise von OptiGDT zur GDT-Dateioptimierung lässt sich in vier Schritte unterteilen:
 1. Überwachung des OptiGDT-Importverzeichnisses hinsichtlich eintreffender GDT-Dateien
-2. Prüfung, ob ein zur GDT-Datei passendes Template existiert
+2. Prüfung, ob ein zur empfangenen GDT-Datei passendes Template existiert (Übereinstimmung von GDT-Dateiname, gerätespezifischem Kennfeld (optional) und GDT-ID (optional)
 3. Bearbeitung/Optimierung der GDT-Datei durch Anwendung des Templates
 4. Speichern der bearbeiteten GDT-Datei in das Importverzeichnis des Praxisverwaltungssystems
 
