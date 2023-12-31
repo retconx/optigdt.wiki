@@ -11,7 +11,7 @@ Vor der eigentlichen Nutzung von OptiGDT müssen die Templates für die zukünft
 
 ![Screenshot 2023-12-30 225918](https://github.com/retconx/optigdt/assets/97043467/732671da-cb9d-40f6-b291-d0b7ce225993)
 
-Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der Feldkennung kann der Inhalt festgelegt werden. Dieser kann entweder ein beliebiger feststehender Text oder der variable Inhalt einer anderen in der GDT-Datei vorkommenden Zeile sein. Letzteres wird in OptiGDT als _Variable_ bezeichnet. Über das Auswahlfeld _Verfügbare Feldkennungen/Inhalte_ kann eine Zeile der GDT-Datei ausgewählt werden, deren Inhalt als Text (_Button T_) oder Variable (_Button V_) in den Inhaltstext an beliebiger Position eingefügt werden kann. Eine Variable wird in der Form ${FKxxxx} eingetragen. Nach Klick auf _Ok_ erscheint die hinzugefügte Zeile am Ende der bearbeiteten GDT-Datei farblich hinterlegt.
+Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der Feldkennung kann der Inhalt festgelegt werden. Dieser kann entweder ein beliebiger feststehender Text oder der variable Inhalt einer anderen in der GDT-Datei vorkommenden Zeile sein. Letzteres wird in OptiGDT als _Variable_ bezeichnet. Über das Auswahlfeld _Verfügbare Feldkennungen/Inhalte_ kann eine Zeile der GDT-Datei ausgewählt werden, deren Inhalt als Text (_Button T_) oder Variable (_Button V_) in den Inhaltstext an beliebiger Position eingefügt werden kann. Eine Variable wird in der Form ${FKxxxx} eingetragen. Nach Klick auf _Ok_ erscheint die hinzugefügte Zeile am Ende der bearbeiteten GDT-Datei farbig hinterlegt.
 
 ![Screenshot 2023-12-30 231715](https://github.com/retconx/optigdt/assets/97043467/31f8812e-50e5-40d0-bcc0-c59ab48209a1)
 
@@ -27,12 +27,20 @@ Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (
 
 ![Screenshot 2023-12-30 232442](https://github.com/retconx/optigdt/assets/97043467/0559cf0f-d913-4faa-8d61-e0205b971322)
 
-Mit dieser Funktion können die Inhalte eines Tests (Feldkennungen 8410, 84xx…) geändert werden. Beispielsweise kann die Testeinheit von _Schläge/min_ auf _/min_ geändert werden. Unter _Eindeutigkeitskriterien_ können für mehrere Feldkennungen Kriterien angegeben werden, die den Test eindeutig innerhalb der GDT-Datei beschreiben. In den meisten Fällen wird die Angabe des Test-Idents (Feldkennung 8410) ausreichend sein. Falls dem nicht so ist, können die Inhalte weiterer Feldkennungen als Kriterien angegeben werden. Dabei besteht auch die Möglichkeit, Variablen einzufügen (wie unter _a. Zeile einfügen_ beschrieben).
-<br/><br/> Vorher:
+Mit dieser Funktion können die Inhalte eines Tests (Feldkennungen 8410, 84xx…) geändert werden. Beispielsweise kann die Testeinheit von _Schläge/min_ auf _/min_ geändert werden. Unter _Eindeutigkeitskriterien_ können für mehrere Feldkennungen Kriterien angegeben werden, die den Test eindeutig innerhalb der GDT-Datei beschreiben. In den meisten Fällen wird die Angabe des Test-Idents (Feldkennung 8410) ausreichend sein. Falls dem nicht so ist, können die Inhalte weiterer Feldkennungen als Kriterien angegeben werden. Dabei besteht auch die Möglichkeit, Variablen einzufügen (wie unter _a. Zeile einfügen_ beschrieben). In der bearbeiteten GDT-Datei wird der geänderte Testinhalt farbig hinterlegt dargestellt.
+<br/><br/> Original:
 <br />![Screenshot 2023-12-30 232903](https://github.com/retconx/optigdt/assets/97043467/6ed46370-aea4-4701-bf85-821819d9f724)
 
-Nachher:
+Bearbeitet:
 <br />![Screenshot 2023-12-30 232527](https://github.com/retconx/optigdt/assets/97043467/1bce7be7-1682-4366-8347-34d56f79ade9)
+
+### d. Test entfernen
+
+![Screenshot 2023-12-31 073418](https://github.com/retconx/optigdt/assets/97043467/fc531a53-d500-4c6a-bdee-31511a979da4)
+
+Mit dieser Funktion kann ein Test (Feldkennungen 8410, 84xx…) entfernt werden. Dafür müssen entsprechende Eindeutigkeitskriterien festgelegt werden (wie unter _c. Test ändern_ beschrieben). In der bearbeiteten GDT-Datei wird der entfernte Test durchgestrichen dargestellt.
+
+![Screenshot 2023-12-31 073618](https://github.com/retconx/optigdt/assets/97043467/f2895362-0b6a-4b94-9956-bb5b7c6ff2cd)
 
 
 
