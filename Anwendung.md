@@ -28,7 +28,7 @@ Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (
 ![Screenshot 2023-12-30 232442](https://github.com/retconx/optigdt/assets/97043467/0559cf0f-d913-4faa-8d61-e0205b971322)
 
 Mit dieser Funktion können die Inhalte eines Tests (Feldkennungen 8410, 84xx…) geändert werden. Beispielsweise kann die Testeinheit von _Schläge/min_ auf _/min_ geändert werden. Unter _Eindeutigkeitskriterien_ können für mehrere Feldkennungen Kriterien angegeben werden, die den Test eindeutig innerhalb der GDT-Datei beschreiben. In den meisten Fällen wird die Angabe des Test-Idents (Feldkennung 8410) ausreichend sein. Falls dem nicht so ist, können die Inhalte weitere Feldkennungen als Kriterien angegeben werden. Dabei besteht auch die Möglichkeit, Variablen wie oben unter _a._ beschrieben einzufügen.
-<br/>Vorher:
+<br/><br/> Vorher:
 <br />![Screenshot 2023-12-30 232903](https://github.com/retconx/optigdt/assets/97043467/6ed46370-aea4-4701-bf85-821819d9f724)
 
 Nachher:
