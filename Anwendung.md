@@ -19,7 +19,7 @@ Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der 
 
 ![Screenshot 2023-12-30 231056](https://github.com/retconx/optigdt/assets/97043467/9cb4ebfe-3056-434e-9003-9c8274064c9f)
 
-Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (durch Setzen eines Häkchens bei _Alle Zeilen_) entfernt. In der bearbeiteten GDT-Datei wird der Inhalt einer entfernten Zeilen durchgestrichen dargestellt.
+Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (durch Setzen eines Häkchens bei _Alle Zeilen_) entfernt. In der bearbeiteten GDT-Datei wird der Inhalt einer entfernten Zeile durchgestrichen dargestellt.
 
 ![Screenshot 2023-12-30 231252](https://github.com/retconx/optigdt/assets/97043467/6c018737-4717-40c9-adad-ef228e8643e3)
 
@@ -27,6 +27,7 @@ Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (
 
 ![Screenshot 2023-12-30 232442](https://github.com/retconx/optigdt/assets/97043467/0559cf0f-d913-4faa-8d61-e0205b971322)
 
+Mit dieser Funktion können die Inhalte eines Tests (Feldkennungen 8410, 84xx…) geändert werden. Beispielsweise kann die Testeinheit von _Schläge/min_ auf _/min_ geändert werden.
 Vorher:
 <br />![Screenshot 2023-12-30 232903](https://github.com/retconx/optigdt/assets/97043467/6ed46370-aea4-4701-bf85-821819d9f724)
 
