@@ -65,7 +65,7 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ![Screenshot 2023-12-31 091456](https://github.com/retconx/optigdt/assets/97043467/343863cc-e240-4ce0-b712-35c8a5189efb)
 
-Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220).
+Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220). In der bearbeiteten GDT-Datei werden zusammengeführte Inhalte farbig hinterlegt dargestellt.
 
 ![Screenshot 2023-12-31 091530](https://github.com/retconx/optigdt/assets/97043467/4d7a0f1a-f288-4ca3-ba1d-72c715ad15ad)
 
