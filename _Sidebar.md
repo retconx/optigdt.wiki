@@ -12,4 +12,4 @@
 
 * [Anwendung](https://github.com/retconx/optigdt/wiki/Anwendung)
 
-* [Anwendung](https://github.com/retconx/optigdt/wiki/Techische-Details)
+* [Technische Details](https://github.com/retconx/optigdt/wiki/Technische-Details)
