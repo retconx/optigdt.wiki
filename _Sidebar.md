@@ -13,3 +13,5 @@
 * [Anwendung](https://github.com/retconx/optigdt/wiki/Anwendung)
 
 * [Technische Details](https://github.com/retconx/optigdt/wiki/Technische-Details)
+
+* [Updates](https://github.com/retconx/optigdt/wiki/Updates)
