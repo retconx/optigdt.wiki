@@ -46,8 +46,8 @@ Mit dieser Funktion kann ein Test (Feldkennungen 8410, 84xx…) entfernt werden.
 Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) ein Test, bestehend aus Test-Ident (Feldkennung 8410), Test-Bezeichnung (Feldkennung 8411), Test-Ergebnis (Feldkennung 8420), sowie Test-Einheit (Feldkennung 8421) erzeugt und der GDT-Datei hinzugefügt werden. Kenntnisse über sogenannte _Reguläre Ausdrücke_ werden vorausgesetzt (siehe z. B. [hier](https://dpunkt.de/produkt/einstieg-in-regulaere-ausdruecke/)).
 <br />Unter _6228-Erkennung_ wird im ersten Schritt die entsprechende 6228-Zeile über das Auswahlfeld ausgewählt. Anschließend werden die Ergebnisse der Zeile, die meist durch eine unterschiedliche Anzahl von Leerzeichen voneinander getrennt sind, in Spalten eingeteilt. Dazu müssen im Textfeld _Trennzeichen_ ein oder mehrere Trennzeichen möglichst in Form eines regulären Ausdrucks angegeben werden. In den Spalten-Aufteilungsfeldern kann das Ergebnis der Aufteilung in Echtzeit überprüft werden. Der reguläre Ausdruck sollte so gewählt werden, dass eine Spalte eine eindeutige Bezeichnung, die in keiner anderen 6228-Zeile der GDT-Datei vorkommen darf, und eine andere Spalte dass gewünschte Ergebnis enthält. In den Textfeldern _Erkennungstext_ und _Erkennungsspalte_ können der eindeutige Erkennugstext sowie die Spalte, in der sich dieser befindet, angegeben werden. In den Spalten-Aufteilungsfeldern wird der Erkennungstext grün hinterlegt. Sobald die Erkennung eindeutig ist, wird dies durch Anzeige eines grünen Häkchens bei _Erkennung eindeutig_ angezeigt. Die
 <br />Im zweiten Schritt wird unter _Test-Definition_ der zukünftige Test definiert. Dafür ist die Angabe eines innerhalb der GDT-Datei eindeutigen Test-Idents, einer Testbezeichnung sowie einer Test-Einheit erforderlich. Das Test-Ergebnis ergibt sich aus der im Textfeld _Ergebnisspalte_ eingetragenen Spalte der ausgewählten 6228-Zeile (in den Spalten-Aufteilungsfeldern blau hinterlegt). In der bearbeiteten GDT-Datei wird der hinzugefügte Test farbig hinterlegt dargestellt.
-
-![Screenshot 2023-12-31 074919](https://github.com/retconx/optigdt/assets/97043467/cb93f6ab-9247-4e37-b27a-93ad521a2d8d)
+<br/><br/> Original:
+<br />![Screenshot 2023-12-31 074919](https://github.com/retconx/optigdt/assets/97043467/cb93f6ab-9247-4e37-b27a-93ad521a2d8d)
 
 ![Screenshot 2023-12-31 074953](https://github.com/retconx/optigdt/assets/97043467/5bf8d0a2-2a1c-46bd-9433-704e62033b02)
 
@@ -61,7 +61,16 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ![Screenshot 2023-12-31 084656](https://github.com/retconx/optigdt/assets/97043467/e447d901-bb8a-4392-a265-f57f505440aa)
 
+###g. Inhalte zusammenführen
 
+![Screenshot 2023-12-31 091456](https://github.com/retconx/optigdt/assets/97043467/343863cc-e240-4ce0-b712-35c8a5189efb)
+
+Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220).
+
+![Screenshot 2023-12-31 091530](https://github.com/retconx/optigdt/assets/97043467/4d7a0f1a-f288-4ca3-ba1d-72c715ad15ad)
+
+Bearbeitet:
+<br />![Screenshot 2023-12-31 091603](https://github.com/retconx/optigdt/assets/97043467/81354a40-8f82-4264-aa32-c43b7dbddafd)
 
 
 Die Arbeitsweise von OptiGDT lässt sich in vier Schritte unterteilen:
