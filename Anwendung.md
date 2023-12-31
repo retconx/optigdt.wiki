@@ -79,3 +79,5 @@ Die Arbeitsweise von OptiGDT zur GDT-Dateioptimierung lässt sich in vier Schrit
 2. Prüfung, ob ein zur GDT-Datei passendes Template existiert
 3. Bearbeitung/Optimierung der GDT-Datei durch Anwendung des Templates
 4. Speichern der bearbeiteten GDT-Datei in das Importverzeichnis des Praxisverwaltungssystems
+
+Durch Klick auf den Button _Verzeichnisüberwachung starten_ ka 
