@@ -15,3 +15,5 @@
 * [Technische Details](https://github.com/retconx/optigdt/wiki/Technische-Details)
 
 * [Update](https://github.com/retconx/optigdt/wiki/Update)
+
+* [Deinstallation](https://github.com/retconx/optigdt/wiki/Deinstallation)
