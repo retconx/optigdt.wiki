@@ -16,7 +16,7 @@ Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der 
 
 ![Screenshot 2024-01-01 145725](https://github.com/retconx/optigdt/assets/97043467/19556bb6-77f5-432b-a467-f9493dec5679)
 
-Mit dieser Funktion kann der Inhalt einer GDT-Zeile oder aller GDT-Zeilen einer Feldkennung  (durch Setzen eines Häkchens bei _Alle Zeilen_) geändert. Dabei besteht auch die Möglichkeit, Variablen einzufügen (wie unter _a. Zeile einfügen_ beschrieben). In der bearbeiteten GDT-Datei wird der geänderte Inhalt farbig hinterlegt dargestellt.
+Mit dieser Funktion kann der Inhalt einer GDT-Zeile oder aller GDT-Zeilen einer Feldkennung  (durch Setzen eines Häkchens bei _Alle Zeilen_) geändert. Über das Auswahlfeld _Zeile_ wird die zu ändernde Zeile angezeigt. Im Textfeld _Neuer Inhalt_ kann der geänderte Inhalt eingetragen werden. Dabei besteht auch die Möglichkeit, Variablen einzufügen (wie unter _a. Zeile einfügen_ beschrieben). In der bearbeiteten GDT-Datei wird der geänderte Inhalt farbig hinterlegt dargestellt.
 
 ![Screenshot 2024-01-01 145829](https://github.com/retconx/optigdt/assets/97043467/cbefb011-4109-4fe3-a010-5b02d345f18f)
 
