@@ -1,6 +1,6 @@
 # Templates
 ## Standard-Verzeichnis
-Verzeichnis, in dem die für die Optimierungsvorgänge erforderlichen Templates gespeichert werden.
+Verzeichnis, in dem die für die Optimierungsvorgänge erforderlichen Templates gespeichert werden. Falls mehrere OptiGDT-Versionen innerhalb eines Praxisnetzwerks laufen, bietet sich hierfür eine Netzwerkfreigabe an. Die Anfertigung eines Backups des Standard-Templateverzeichnisses ist ratsam.
 
 ## Verzögerung bis zur Bearbeitung [Sekunden]
 Zeit in Sekunden, die gewartet werden soll, bis OptiGDT eine neu erkannte GDT-Datei einliest und bearbeitet (Standardwert: 3).
