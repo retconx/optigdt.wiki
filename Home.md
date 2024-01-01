@@ -5,7 +5,7 @@ OptiGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Opt
 <br />Werden die von externen Mess- und Diagnostikgeräten (EKG, Spirometrie, 24h-Blutdruck...) erzeugten GDT-Dateien in das Praxisverwaltungssystem importiert, erscheinen die Messwerte und Befundtexte dort häufig nicht in der gewünschten Form. Beispiele hierfür sind:
 * Formatierungsfehler von tabellarisch zusammengefassten Messwerten/Befundtexten
 * Fremdsprachliche Messwertbezeichnungen und/oder -einheiten
-* Übertragung von nicht relevanten in der Karteikarte nicht benötigten Messwerten
+* Übertragung von nicht relevanten, in der Karteikarte nicht benötigten Messwerten
 
 OptiGDT "fängt" von exernen Geräten erzeugte GDT-Dateien vor dem Import ins Praxisverwaltungssystem "ab", bearbeitet diese nach individuellen Vorgaben und leitet sie anschließend an das Praxisverwaltungssystem weiter. Ferner bietet OptiGDT die Möglichkeit, beliebige Messergebnisse in individueller Zusammenstellung in einer neu erzeugten Befundzeile zusammenzufassen.
 <br />Als Bearbeitungs-/ Optimierungsrichtlinie verwendet OptiGDT in einem Templateverzeichnis abgelegte XML-Dateien. Diese werden zuvor in einem einmaligen Vorgang für beliebige von externen Geräten erzeugte GDT-Dateien erzeugt und im Templateverzeichnis gespeichert. Auf diese Weise besteht die Möglichkeit, für jedes externe Gerät bzw. die jeweils davon erzeugte GDT-Datei ein Template zu erstellen.
