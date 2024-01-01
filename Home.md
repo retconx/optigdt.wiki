@@ -18,6 +18,8 @@ OptiGDT "fängt" von exernen Geräten erzeugte GDT-Dateien vor dem Import ins Pr
 
 ![Screenshot 2024-01-01 150017](https://github.com/retconx/optigdt/assets/97043467/a1d4ac94-438e-464f-bef1-9c08ceda0448)
 
+<img width="1312" alt="Bildschirmfoto 2024-01-01 um 19 15 49" src="https://github.com/retconx/optigdt/assets/97043467/84e4931d-4347-4a3f-92a0-9b7845d55d28">
+
 ![tempsnip](https://github.com/retconx/optigdt/assets/97043467/eca9cc32-930d-4885-8f04-b46217aef40b)
 
 ![Screenshot 2023-12-28 201752](https://github.com/retconx/optigdt/assets/97043467/14cff8a4-06ff-43be-815d-ac2458f13052)
