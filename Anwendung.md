@@ -95,7 +95,7 @@ Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ 
 
 Name, GDT-ID, gerätespezifisches Kennfeld, GDT-ID, GDT-Dateiname und Exportverzeichnis können hier entsprechend angepasst werden. Zu beachten ist, dass sich Änderungen auf die Erkennung von GDT-Dateien und deren Optimierung bzw. die Auswahl des richtigen Templates auswirken können.
 <br /> Durch Setzen eines Häkchens unter dem Papierkorb-Symbol kann ein Template endgültig aus dem Standard-Templateverzeichnis gelöscht werden.
-**Hinweis:** Die Anfertigung eines Backups des Standard-Templateverzeichnisses ist ratsam.
+<br />**Hinweis:** Die Anfertigung eines Backups des Standard-Templateverzeichnisses ist ratsam.
 
 # B. Nutzung der GDT-Verzeichnisüberwachung
 
@@ -107,3 +107,6 @@ Die Arbeitsweise von OptiGDT zur GDT-Dateioptimierung lässt sich in vier Schrit
 
 Durch Klick auf den Button _Verzeichnisüberwachung starten_ wird OptiGDGT „scharf geschaltet“ und überwacht nun das Importverzeichnis auf neu eintreffende GDT-Dateien. Befinden sich noch GDT-Dateien im Importverzeichnis, kann ausgewählt werden, ob diese bearbeitet werden oder gelöscht werden sollen. Die Größe des OptiGDT-Fenster wird automatisch minimiert.
 <br />Durch Klick auf den Button _Verzeichnisüberwachung anhalten_ wird die Verzeichnisüberwachung gestoppt und es können beispielsweise Template-Anpassungen oder die Erstellung neuer Templates erfolgen.
+
+## Direkter Start der Verzeichnisüberwachung
+Sind alle notwendigen Templates angefertigt, kann OptiGDT direkt im Überwachungsmoduns gestartet werden. Hierzu dient das Programmstart-Argument „ue“. Unter Windows empfiehlt sich, eine Verknüpfung der Datei „optigdt.exe“ zu erstellen, in deren Eigenschaften als im Textfeld „Ziel“ das Argument „ue“, getrennt durch ein Leerzeichen, an den Programmpfad angefügt werden kann.
