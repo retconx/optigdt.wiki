@@ -12,7 +12,14 @@ Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der 
 
 ![Screenshot 2023-12-30 231715](https://github.com/retconx/optigdt/assets/97043467/31f8812e-50e5-40d0-bcc0-c59ab48209a1)
 
-### b. Zeile entfernen
+### b. Zeile ändern
+
+![Screenshot 2024-01-01 145725](https://github.com/retconx/optigdt/assets/97043467/19556bb6-77f5-432b-a467-f9493dec5679)
+Mit dieser Funktion kann der Inhalt einer GDT-Zeile oder aller GDT-Zeilen einer Feldkennung  (durch Setzen eines Häkchens bei _Alle Zeilen_) geändert. Dabei besteht auch die Möglichkeit, Variablen einzufügen (wie unter _a. Zeile einfügen_ beschrieben). In der bearbeiteten GDT-Datei wird der geänderte Inhalt farbig hinterlegt dargestellt.
+
+![Screenshot 2024-01-01 145829](https://github.com/retconx/optigdt/assets/97043467/cbefb011-4109-4fe3-a010-5b02d345f18f)
+
+### c. Zeile entfernen
 
 ![Screenshot 2023-12-30 231056](https://github.com/retconx/optigdt/assets/97043467/9cb4ebfe-3056-434e-9003-9c8274064c9f)
 
@@ -20,7 +27,7 @@ Mit dieser Funktion wird eine GDT-Zeile oder alle GDT-Zeilen einer Feldkennung (
 
 ![Screenshot 2023-12-30 231252](https://github.com/retconx/optigdt/assets/97043467/6c018737-4717-40c9-adad-ef228e8643e3)
 
-### c. Test ändern
+### d. Test ändern
 
 ![Screenshot 2023-12-30 232442](https://github.com/retconx/optigdt/assets/97043467/0559cf0f-d913-4faa-8d61-e0205b971322)
 
@@ -31,7 +38,7 @@ Mit dieser Funktion können die Inhalte eines Tests (Feldkennungen 8410, 84xx…
 Bearbeitet:
 <br />![Screenshot 2023-12-30 232527](https://github.com/retconx/optigdt/assets/97043467/1bce7be7-1682-4366-8347-34d56f79ade9)
 
-### d. Test entfernen
+### e. Test entfernen
 
 ![Screenshot 2023-12-31 073418](https://github.com/retconx/optigdt/assets/97043467/fc531a53-d500-4c6a-bdee-31511a979da4)
 
@@ -39,7 +46,7 @@ Mit dieser Funktion kann ein Test (Feldkennungen 8410, 84xx…) entfernt werden.
 
 ![Screenshot 2023-12-31 073618](https://github.com/retconx/optigdt/assets/97043467/f2895362-0b6a-4b94-9956-bb5b7c6ff2cd)
 
-### e. Test aus 6228-Zeile
+### f. Test aus 6228-Zeile
 Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) ein Test, bestehend aus Test-Ident (Feldkennung 8410), Test-Bezeichnung (Feldkennung 8411), Test-Ergebnis (Feldkennung 8420), sowie Test-Einheit (Feldkennung 8421) erzeugt und der GDT-Datei hinzugefügt werden. Kenntnisse über sogenannte _Reguläre Ausdrücke_ werden vorausgesetzt (siehe z. B. [hier](https://dpunkt.de/produkt/einstieg-in-regulaere-ausdruecke/)).
 <br />Unter _6228-Erkennung_ wird im ersten Schritt die entsprechende 6228-Zeile über das Auswahlfeld ausgewählt. Anschließend werden die Ergebnisse der Zeile, die meist durch eine unterschiedliche Anzahl von Leerzeichen voneinander getrennt sind, in Spalten eingeteilt. Dazu müssen im Textfeld _Trennzeichen_ ein oder mehrere Trennzeichen möglichst in Form eines regulären Ausdrucks angegeben werden. In den Spalten-Aufteilungsfeldern kann das Ergebnis der Aufteilung in Echtzeit überprüft werden. Der reguläre Ausdruck sollte so gewählt werden, dass eine Spalte eine eindeutige Bezeichnung, die in keiner anderen 6228-Zeile der GDT-Datei vorkommen darf, und eine andere Spalte dass gewünschte Ergebnis enthält. In den Textfeldern _Erkennungstext_ und _Erkennungsspalte_ können der eindeutige Erkennugstext sowie die Spalte, in der sich dieser befindet, angegeben werden. In den Spalten-Aufteilungsfeldern wird der Erkennungstext grün hinterlegt. Sobald die Erkennung eindeutig ist, wird dies durch Anzeige eines grünen Häkchens bei _Erkennung eindeutig_ angezeigt. Die
 <br />Im zweiten Schritt wird unter _Test-Definition_ der zukünftige Test definiert. Dafür ist die Angabe eines innerhalb der GDT-Datei eindeutigen Test-Idents, einer Testbezeichnung sowie einer Test-Einheit erforderlich. Das Test-Ergebnis ergibt sich aus der im Textfeld _Ergebnisspalte_ eingetragenen Spalte der ausgewählten 6228-Zeile (in den Spalten-Aufteilungsfeldern blau hinterlegt). In der bearbeiteten GDT-Datei wird der hinzugefügte Test farbig hinterlegt dargestellt.
@@ -48,7 +55,7 @@ Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) 
 
 ![Screenshot 2023-12-31 074953](https://github.com/retconx/optigdt/assets/97043467/5bf8d0a2-2a1c-46bd-9433-704e62033b02)
 
-### f. Befund aus Test
+### g. Befund aus Test
 
 ![Screenshot 2023-12-31 091251](https://github.com/retconx/optigdt/assets/97043467/fd6e1f43-9c19-4352-8a76-dcbf39cec8f3)
 
@@ -58,7 +65,7 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ![Screenshot 2023-12-31 084656](https://github.com/retconx/optigdt/assets/97043467/e447d901-bb8a-4392-a265-f57f505440aa)
 
-###g. Inhalte zusammenführen
+### h. Inhalte zusammenführen
 
 ![Screenshot 2023-12-31 091456](https://github.com/retconx/optigdt/assets/97043467/343863cc-e240-4ce0-b712-35c8a5189efb)
 
