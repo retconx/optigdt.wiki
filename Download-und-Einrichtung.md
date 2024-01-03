@@ -1,10 +1,10 @@
 # 1. Release-Download:
 ## Windows
-In Kürze verfügbar...
+https://github.com/retconx/dosisgdt/releases/download/v2.0.2/OptiGDT.zip
 ## MacOS
-In Kürze verfügbar...
+https://github.com/retconx/dosisgdt/releases/download/v2.0.2/OptiGDT.app.zip
 ## Linux
-In Kürze verfügbar...
+https://github.com/retconx/dosisgdt/releases/download/v2.0.2/OptiGDT.tar.xz
 
 # 2. zip-Dateien entpacken
 ## Windows
