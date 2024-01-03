@@ -8,8 +8,8 @@ Sobald eine neue GDT-Datei im OptiGDT-Import/ -Überwachungsverzeichnis gespeich
 
 # Test ändern/entfernen, Befund aus Text
 ## Maximale Anzahl Eindeutigkeitskriterien
-Maximale Anzahl an Kriterien, die zur eindeutigen Identifizierung eines Tests innerhalb einer GDT-Datei ausgewählt werden kann.
-Zum Bearbeiten/Entfernen eines Tests oder zur Verwendung eines Testergebnisses in einer individuell erzeugten Befundzeile muss der Test innerhalb der GDT-Datei eindeutig identifizierbar sein. Neben dem Test-Ident (Feldkennung 8410) können hierfür auch weitere Kriterien, z. B. das Probenmaterial-Ident (Feldkennung 8428) herangezogen werden. Die maximale Anzahl an definierbaren Eindeutigkeitskriterien kann hier festgelegt werden (Standardwert: 3).
+Maximale Anzahl an Kriterien, die zur eindeutigen Identifizierung eines Tests innerhalb einer GDT-Datei ausgewählt werden kann (Standardwert: 3).
+Zum Bearbeiten/Entfernen eines Tests oder zur Verwendung eines Testergebnisses in einer individuell erzeugten Befundzeile muss der Test innerhalb der GDT-Datei eindeutig identifizierbar sein. Neben dem Test-Ident (Feldkennung 8410) können hierfür auch weitere Kriterien, z. B. das Probenmaterial-Ident (Feldkennung 8428) herangezogen werden.
 
 ## Maximale Anzahl Änderungen pro Test
 Maximale Anzahl der zu ändernden Testinhalte (Standardwert: 2, z. B. für Test-Bezeichung und Test-Einheit)
