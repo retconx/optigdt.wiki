@@ -12,7 +12,7 @@ Maximale Anzahl an Kriterien, die zur eindeutigen Identifizierung eines Tests in
 Zum Bearbeiten/Entfernen eines Tests oder zur Verwendung eines Testergebnisses in einer individuell erzeugten Befundzeile muss der Test innerhalb der GDT-Datei eindeutig identifizierbar sein. Neben dem Test-Ident (Feldkennung 8410) können hierfür auch weitere Kriterien, z. B. das Probenmaterial-Ident (Feldkennung 8428) herangezogen werden.
 
 ## Maximale Anzahl Änderungen pro Test
-Maximale Anzahl der zu ändernden Testinhalte (Standardwert: 2, z. B. für Test-Bezeichung und Test-Einheit)
+Maximale Anzahl der zu ändernden Testinhalte (Standardwert: 2, z. B. für Test-Bezeichung und Test-Einheit).
 
 # Test aus 6228-Zeile
 ## Maximale Anzahl 6228-Spalten
