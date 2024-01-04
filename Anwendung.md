@@ -58,13 +58,13 @@ Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) 
 
 ### g. Befund aus Test
 
-![Screenshot 2023-12-31 091251](https://github.com/retconx/optigdt/assets/97043467/fd6e1f43-9c19-4352-8a76-dcbf39cec8f3)
+![Unbenannt1](https://github.com/retconx/optigdt/assets/97043467/bdeb679a-11ce-4187-8a2a-72c15257d398)
 
 Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeugt werden, die beliebige in der GDT-Datei vorkommende Testergebnisse (Feldkennungen 8420) enthält.
 <br /> In einem ersten Schritt werden zunächst unter _Testübernahme definieren_ - _Eindeutigkeitskriterien_ für einen Test, dessen Ergebnis in die Befundzeile übernommen werden soll, Eindeutigkeitskriterien festgelegt (wie unter _c. Test ändern_ beschrieben). Anschließend werden unter _Platzhalter_ die Feldkennung des Testinhalts (in der Regel 8420 für das Test-Ergebnis) sowie eine Platzhalter-Bezeichnung, die für den Inhalt dieser Feldkennung steht, angegeben. Durch den Button _Den Testübernahmen hinzufügen_ wird dieser Platzhalter dem Listenfeld _Testübernahmen_ hinzugefügt. Eine solche Testübernahme kann beliebig oft erfolgen. Zu beachten ist, dass die Platzhalter-Bezeichnungen eindeutig sein müssen.
 <br />Im zweiten Schritt wird unter _Befundzeile_ der gewünschte Befundtext eingetragen. Die zuvor definierten Testübernahme-Platzhalter können durch Klick auf den Button _Testübernahme einfügen_ in der Form _${&lt;Platzhalter-Bezeichnung&gt;}_ an die aktuelle Cursorposition übernommen werden. Durch Einfügen zweier Schrägstriche "//" kann ein Zeilenumbruch provoziert werden. In der bearbeiteten GDT-Datei entspricht dies einer zusätzlichen 6220-Zeile.
 
-![Screenshot 2023-12-31 084656](https://github.com/retconx/optigdt/assets/97043467/e447d901-bb8a-4392-a265-f57f505440aa)
+![Unbenannt2](https://github.com/retconx/optigdt/assets/97043467/43b722ad-53d2-445d-a548-1f79dc6e6744)
 
 ### h. Inhalte zusammenführen
 
