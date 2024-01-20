@@ -2,7 +2,7 @@
 Durch Download und Ausführung des [Quellcodes](https://github.com/retconx/optigdt) kann OptiGDT vollständig kostenlos genutzt werden.
 
 # Release-Versionen
-Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausführbare Programmdateien.
+Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausführbare Programmdateien /-pakete.
 <br />Für deren Nutzung wird die Angabe einer lebenslangen Arztnummer (LANR) vorausgesetzt, die neben der Vorbeugung einer unkontrolliert unsachgemäßen Nutzung der Software der Erzeugung eines Lizenzschlüssels dient. Dieser ist nur in Kombination mit der angegebenen LANR gültig.
 <br /><br />Für 30 Tage kann eine OptiGDT Release-Version kostenlos genutzt werden (30-Tage-Lizenz). 
 <br /><br />Eine unbefristete Lizenz kann für 400 € erworben werden. NutzerInnen früherer OptiGDT-Versionen (1.x.x) erhalten eine unbefristete Lizenz für 200 €. Bei inflationsgeschützter Bezahlung in Bitcoin, auch via Lightning-Netzwerk, wird ein Rabatt von 10% gewährt.
