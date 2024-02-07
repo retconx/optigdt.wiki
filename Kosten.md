@@ -11,4 +11,4 @@ Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausfü
 **Lizenzvereinbarung (EULA):** Vor der Anforderung eines Lizenzschlüssels lesen Sie bitte die [Endnutzer-Lizenzvereinbarung](https://gdttools.de/Lizenzvereinbarung_OptiGDT.pdf), von deren Zustimmung bei der Nutzung von OptiGDT ausgegangen wird.
 <br /><br />**Hinweis für IT-Dienstleister**: Zu Testzwecken ist auf Anfrage die Erstellung einer "Pseudo-Lizenz" möglich.
 
-<br /><br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
+<br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
