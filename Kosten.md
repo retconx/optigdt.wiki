@@ -9,6 +9,6 @@ Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausfü
 <br /><br />Um einen Lizenzschlüssel zu erhalten, senden Sie bitte Ihren Namen, Ihre Anschrift (Rechnungsanschrift), Ihre LANR sowie möglichst auch den Namen des verwendeten Praxisverwaltungssystems per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20OptiGDT). Den unbefristeten Lizenzschlüssel erhalten Sie nach Begleich der Rechnung, die Ihnen per E-Mail zugesendet wird.
 
 **Lizenzvereinbarung (EULA):** Vor der Anforderung eines Lizenzschlüssels lesen Sie bitte die [Endnutzer-Lizenzvereinbarung](https://gdttools.de/Lizenzvereinbarung_OptiGDT.pdf), von deren Zustimmung bei der Nutzung von OptiGDT ausgegangen wird.
-<br /><br />**Hinweis für IT-Dienstleister**: Zu Testzwecken ist auf Anfrage die Erstellung einer "Pseudo-Lizenz" möglich.
+<br /><br />**Hinweis für IT-Betreuungsfirmen**: Zu Testzwecken ist auf Anfrage die Erstellung einer "Pseudo-Lizenz" möglich.
 
 <br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
