@@ -77,6 +77,13 @@ Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. E
 Bearbeitet:
 <br />![Screenshot 2023-12-31 091603](https://github.com/retconx/optigdt/assets/97043467/81354a40-8f82-4264-aa32-c43b7dbddafd)
 
+### i. PDF-Datei hinzufügen
+
+![OptimierungPdfHinzufügen](https://github.com/retconx/optigdt/assets/97043467/1d305d4b-1948-4d4d-b597-ef69fb545971)
+
+Einige externe Geräte bieten die Möglichkeit, eine Befundzusammenfassung als PDF-Datei zu erzeugen; allerdings ohne die Option, diese automatisch mittels GDT an das PVS zu übertragen. Häufig muss die PDF-Datei gespeichert und anschließend als Dokument in das PVS importiert werden.
+<br />Mit der OptiGDT-Funktion _PDF-Datei hinzufügen_ kann dieser Vorgang automatisiert werden. Dazu muss in den Textfeldern _Originalpfad_ und _Originalname_ der Pfad zur vom externen Gerät gespeicherten PDF-Datei angegeben werden. Das Untersuchungsdazum
+
 Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann.
 
 ## 3. Speichern des Templates
