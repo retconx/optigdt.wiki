@@ -82,7 +82,7 @@ Bearbeitet:
 ![OptimierungPdfHinzufügen](https://github.com/retconx/optigdt/assets/97043467/1d305d4b-1948-4d4d-b597-ef69fb545971)
 
 Einige externe Geräte bieten die Möglichkeit, eine Befundzusammenfassung als PDF-Datei zu erzeugen; allerdings ohne die Option, diese automatisch mittels GDT an das PVS zu übertragen. Häufig muss die PDF-Datei gespeichert und anschließend als Dokument in das PVS importiert werden.
-<br />Mit der OptiGDT-Funktion _PDF-Datei hinzufügen_ kann dieser Vorgang automatisiert werden. Dazu muss in den Textfeldern _Originalpfad_ und _Originalname_ der Pfad zur vom externen Gerät gespeicherten PDF-Datei angegeben werden. Das Untersuchungsdazum
+<br />Mit der OptiGDT-Funktion _PDF-Datei hinzufügen_ kann dieser Vorgang automatisiert werden. Dazu muss in den Textfeldern _Originalpfad_ und _Originalname_ der Pfad zur vom externen Gerät gespeicherten PDF-Datei angegeben werden. Dabei besteht die Möglichkeit, das Untersuchungsdatum und/oder die Untersuchungszeit als Variable einzufügen. Im Textfeld _Speicher
 
 Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann.
 
