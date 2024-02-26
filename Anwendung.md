@@ -82,7 +82,7 @@ Bearbeitet:
 ![OptimierungPdfHinzufügen](https://github.com/retconx/optigdt/assets/97043467/1d305d4b-1948-4d4d-b597-ef69fb545971)
 
 Einige externe Geräte bieten die Möglichkeit, eine Befundzusammenfassung als PDF-Datei zu erzeugen; allerdings ohne die Option, diese automatisch mittels GDT an das PVS zu übertragen. Häufig muss die PDF-Datei gespeichert und anschließend als Dokument in das PVS importiert werden.
-<br />Mit der OptiGDT-Funktion _PDF-Datei hinzufügen_ kann dieser Vorgang automatisiert werden. Dazu muss unter _Originaldatie_ das Verzeichnis und der Name der vom externen Gerät gespeicherten PDF-Datei angegeben werden. Dabei besteht die Möglichkeit, das Untersuchungsdatum und/oder die Untersuchungszeit als Variable einzufügen. Unter _Übertragene Datei_ wird der Name angegeben, unter der das PDF-Dokument in der Karteikarte des PVS erscheinen soll. In der bearbeiteten GDT-Datei werden die hinzugefügten Zeilen farbig hinterlegt dargestellt.
+<br />Mit der OptiGDT-Funktion _PDF-Datei hinzufügen_ kann dieser Vorgang automatisiert werden. Dazu muss unter _Originaldatei_ das Verzeichnis und der Name der vom externen Gerät gespeicherten PDF-Datei angegeben werden. Dabei besteht die Möglichkeit, das Untersuchungsdatum und/oder die Untersuchungszeit als Variable einzufügen. Unter _Übertragene Datei_ wird der Name angegeben, unter der das PDF-Dokument in der Karteikarte des PVS erscheinen soll. Zu beachten ist, dass die PDF-Datei VOR der Übertragung der GDT-Datei an das PVS im angegebenen Verzeichnis unter dem angegebenen Namen gespeichert sein muss gespeichert werden muss. Andernfalls kann keine Übertragung der PDF-Datei stattfinden. In der bearbeiteten GDT-Datei werden die hinzugefügten Zeilen farbig hinterlegt dargestellt.
 
 Bearbeitet:
 <br />
