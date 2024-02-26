@@ -88,6 +88,8 @@ Bearbeitet:
 <br />
 ![OptimierungPdfHinzufügen2](https://github.com/retconx/optigdt/assets/97043467/1bc834e9-b1d0-410f-96cf-768f0d9edb0a)
 
+### Optimierungen bearbeiten und entfernen
+
 Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann.
 
 ## 3. Speichern des Templates
