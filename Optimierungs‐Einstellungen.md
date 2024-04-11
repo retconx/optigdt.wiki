@@ -19,7 +19,8 @@ Maximale Anzahl der zu ändernden Testinhalte (Standardwert: 2, z. B. für Test-
 Maximale Anzahl an Spalten, in die ein formatierter Erebnistext (Feldkennung 6228) unterteilt werden kann (Standardwert: 6).
 
 # Allgemein
-## Dezimalpunkt 
+## Dezimalkomma statt -punkt in Befund (6220)
+Ist diese Option aktiviert, werden Dezimalpunkte im Befundtext (Feldkennung 6220) in Kommas gewandelt.
 
 # Beispiel
 ![einstellungenOptimierung](https://github.com/retconx/optigdt/assets/97043467/d63f0cae-7882-4828-aade-5a57ad748fe8)
