@@ -18,7 +18,10 @@ Maximale Anzahl der zu ändernden Testinhalte (Standardwert: 2, z. B. für Test-
 ## Maximale Anzahl 6228-Spalten
 Maximale Anzahl an Spalten, in die ein formatierter Erebnistext (Feldkennung 6228) unterteilt werden kann (Standardwert: 6).
 
+# Allgemein
+## Dezimalpunkt 
+
 # Beispiel
-![Screenshot 2023-12-28 191609](https://github.com/retconx/optigdt/assets/97043467/5f2f5297-6a50-4b7f-bbef-72df9c3c01dd)
+![einstellungenOptimierung](https://github.com/retconx/optigdt/assets/97043467/d63f0cae-7882-4828-aade-5a57ad748fe8)
 
 
