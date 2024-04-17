@@ -2,9 +2,6 @@
 
 OptiGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Optimierung von GDT-Dateien vor der Übertragung in das Praxisverwaltungssystem.
 
-**Wichtiger Hinweis:**
-* OptiGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
-
 <br />_Kurzbeschreibung:_ 
 <br />Werden die von externen Mess- und Diagnostikgeräten (EKG, Spirometrie, 24h-Blutdruck...) erzeugten GDT-Dateien in das Praxisverwaltungssystem importiert, erscheinen die Messwerte und Befundtexte dort häufig nicht in der gewünschten Form. Beispiele hierfür sind:
 * Formatierungsfehler von tabellarisch zusammengefassten Messwerten/Befundtexten
@@ -30,3 +27,5 @@ OptiGDT "fängt" von exernen Geräten erzeugte GDT-Dateien vor dem Import ins Pr
 
 ![Unbenannt](https://github.com/retconx/optigdt/assets/97043467/dbd3656b-1b21-4457-8945-9a73a69969e0)
 
+**Wichtiger Hinweis:**
+* OptiGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
