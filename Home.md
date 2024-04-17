@@ -2,7 +2,7 @@
 
 OptiGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Optimierung von GDT-Dateien vor der Übertragung in das Praxisverwaltungssystem.
 
-<br />**Wichtiger Hinweis:**
+**Wichtiger Hinweis:**
 * OptiGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
 
 <br />_Kurzbeschreibung:_ 
