@@ -1,7 +1,7 @@
 # A. Template-Erstellung
 Vor der eigentlichen Nutzung von OptiGDT müssen die Templates (Optimierungs-„Anleitungen“) für die zukünftig zu optimierenden GDT-Dateien erstellt werden.
 ## 1. Öffnen der GDT-Datei
-Über den Menüpunkt _GDT-Datei -> Öffnen_ wird die zu bearbeitende GDT-Datei geladen und im OptiGDT-Hauptfenster geöffnet. Die GDT-Datei erscheint doppelt in zwei Listen. Die linke Liste enthält die unveränderte Original-Datei und dient dem Vergleich mit der in der rechten Liste dargestellten bearbeiteten Datei. Zu beachten ist, dass ausschließlich Dateien mit der Endung _.gdt_ oder _.000_ - _.999_ geöffnet werden können. Gegebenenfalls muss dies in den GDT-Einstellungen des jeweiligen externen Gerätes festgelegt werden.
+Über den Menüpunkt _GDT-Datei -> Öffnen_ wird die zu bearbeitende GDT-Datei geladen und im OptiGDT-Hauptfenster geöffnet. Die GDT-Datei erscheint doppelt in zwei Listen. Die linke Liste enthält die unveränderte Original-Datei und dient dem Vergleich mit der in der rechten Liste dargestellten bearbeiteten Datei. Zu beachten ist, dass ausschließlich Dateien mit den Endungen _.gdt_ oder _.000_ - _.999_ geöffnet werden können. Gegebenenfalls muss dies in den GDT-Einstellungen des jeweiligen externen Gerätes festgelegt werden.
 ## 2. Bearbeiten der GDT-Datei
 Über das Menü _Optimierung_ oder die Optimierungs-Buttons ganz rechts stehen die folgenden Optimierungen zur Verfügung:
 ### a. Zeile hinzufügen
