@@ -1,5 +1,5 @@
 # Importverzeichnisse
-Das Verzeichnisse, die von OptiGDT hinsichtlich neu eintreffender GDT-Dateien überwacht werden um diese dann in optimierter Form an das Praxisverwaltungssystem weiterleiten zu können. Unter Windows ist auch die Angabe von UNC-Pfaden möglich. Neben dem primären lässt sich optional ein sekundäres Importverzeichnis definieren.
+Das Verzeichnisse, die von OptiGDT hinsichtlich neu eintreffender GDT-Dateien überwacht werden, um diese dann in optimierter Form an das Praxisverwaltungssystem weiterleiten zu können. Unter Windows ist auch die Angabe von UNC-Pfaden möglich. Neben dem primären lässt sich optional ein sekundäres Importverzeichnis definieren.
 ## Primär
 Das primäre Importverzeichnis ist zwingend erforderlich um die Verzeichnisüberwachung aktivieren zu können. Falls das Verzeichnis nicht existiert, kann die Überwachung nicht gestartet werden. Dieses Verzeichnis sollte in den GDT-Einstellungen der externen Geräte als Exportverzeichnis angegeben werden.
 ## Sekundär
