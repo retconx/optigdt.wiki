@@ -108,10 +108,11 @@ Gleichzeitig mit dem Speichern des Templates wird die aktuell geöffnete GDT-Dat
 Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ geladen werden. Wurde zuvor nicht eine dazu passende GDT-Datei geöffnet, versucht OptiGDT die entsprechende Referenz-GDT-Datei zu öffnen. Auf diese Weise können Templates jederzeit angepasst werden.
 <br /> Über den Menüpunkt _Templates_ - _Templates verwalten_ werden alle bisher im Standard-Templateverzeichnis abgelegten Templates angezeigt.
 
-![Screenshot 2023-12-31 125427](https://github.com/retconx/optigdt/assets/97043467/8b11ce8c-7f88-488e-a89a-51f62a8b7cd9)
+![temlatesVerwalten](https://github.com/user-attachments/assets/d6443a4b-1bc4-4373-a053-f62a841ef58d)
 
 Name, GDT-ID, gerätespezifisches Kennfeld, GDT-ID, GDT-Dateiname und Exportverzeichnis können hier entsprechend angepasst werden. Zu beachten ist, dass sich Änderungen auf die Erkennung von GDT-Dateien und deren Optimierung bzw. die Auswahl des richtigen Templates auswirken können.
 <br /> Durch Setzen eines Häkchens unter dem Papierkorb-Symbol kann ein Template endgültig aus dem Standard-Templateverzeichnis gelöscht werden.
+<br />Durch Klick auf den Button _Referent-GDT-Dateiverzeichnis bereinigen_ können Referenz-GDT-Dateien, für die kein passendes Template zur Verfügung steht, entfernt werden.
 <br />**Hinweis:** Die Anfertigung eines Backups des Standard-Templateverzeichnisses ist ratsam.
 
 # B. Nutzung der GDT-Verzeichnisüberwachung
