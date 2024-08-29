@@ -10,7 +10,7 @@
 
 * [LANR/Lizenzschlüssel](https://github.com/retconx/optigdt/wiki/LANR-Lizenzschlüssel)
 
-* [Einstellungen importieren und exportieren]()
+* [Einstellungen importieren und exportieren](https://github.com/retconx/optigdt/wiki/Einstellungen-importieren-und-exportieren)
 
 * [Anwendung](https://github.com/retconx/optigdt/wiki/Anwendung)
 
