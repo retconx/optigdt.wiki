@@ -9,4 +9,4 @@ Wählen Sie hier, welche Einstellungen importiert bzw. exportiert werden sollen.
 > <sup>1)</sup> Für die Nutzung dieser Funktion ist eine gültige LANR/Lizenzschlüsselkombination erforderlich, die im Einstellungsmenüpunkt "LANR/Lizenzschlüssel" eingetragen werden kann (siehe auch [Kosten](https://github.com/retconx/dosisgdt/wiki/Kosten)).
 
 # Beispiel
-![einstellungenImExportieren](https://github.com/user-attachments/assets/8c9b08f8-e47a-43fa-b0c5-97f1cfb9a6a4)
+![einstellungenImExportieren](https://github.com/user-attachments/assets/4c6fc631-299d-4779-98cc-273f6ff6523f)
