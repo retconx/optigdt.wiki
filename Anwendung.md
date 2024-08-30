@@ -112,7 +112,7 @@ Bereits gespeicherte Templates können über den Menüpunkt _Template -> Laden_ 
 
 Name, GDT-ID, gerätespezifisches Kennfeld, GDT-ID, GDT-Dateiname und Exportverzeichnis können hier entsprechend angepasst werden. Zu beachten ist, dass sich Änderungen auf die Erkennung von GDT-Dateien und deren Optimierung bzw. die Auswahl des richtigen Templates auswirken können.
 <br /> Durch Setzen eines Häkchens unter dem Papierkorb-Symbol kann ein Template endgültig aus dem Standard-Templateverzeichnis gelöscht werden.
-<br />Durch Klick auf den Button _Referenz-GDT-Dateiverzeichnis bereinigen_ können Referenz-GDT-Dateien, für die kein passendes Template zur Verfügung steht, entfernt werden.
+<br />Durch Klick auf den Button _Referenz-GDT-Dateiverzeichnis bereinigen_ können Referenz-GDT-Dateien, für die kein passendes Template mehr zur Verfügung steht, entfernt werden.
 <br />**Hinweis:** Die Anfertigung eines Backups des Standard-Templateverzeichnisses ist ratsam.
 
 # B. Nutzung der GDT-Verzeichnisüberwachung
