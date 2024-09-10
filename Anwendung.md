@@ -68,7 +68,7 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ### h. Inhalte zusammenführen
 
-![Screenshot 2023-12-31 091456](https://github.com/retconx/optigdt/assets/97043467/343863cc-e240-4ce0-b712-35c8a5189efb)
+![OptimierungInhalteZusammenführen](https://github.com/user-attachments/assets/8faf2b8f-5ad2-412c-930a-4b0650ceaf75)
 
 Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220). In der bearbeiteten GDT-Datei werden zusammengeführte Inhalte farbig hinterlegt dargestellt.
 
