@@ -70,7 +70,7 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ![OptimierungInhalteZusammenführen](https://github.com/user-attachments/assets/8faf2b8f-5ad2-412c-930a-4b0650ceaf75)
 
-Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220). In der bearbeiteten GDT-Datei werden zusammengeführte Inhalte farbig hinterlegt dargestellt.
+Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220). Über die Comboxox _Zeichen einfügen_ kann zwischen den zusammengeführten Zeilen ein Leerzeichen (" "), ein Komma(", ") oder ein Strichpunkt ("; ") eingefügt werden. In der bearbeiteten GDT-Datei werden zusammengeführte Inhalte farbig hinterlegt dargestellt.
 
 ![Screenshot 2023-12-31 091530](https://github.com/retconx/optigdt/assets/97043467/4d7a0f1a-f288-4ca3-ba1d-72c715ad15ad)
 
