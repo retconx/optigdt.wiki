@@ -6,7 +6,7 @@
 
 * [Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs%E2%80%90Einstellungen)
 
-* [GDT-Einstellungen](https://github.com/retconx/optigdt/wiki/Allgemeine-Einstellungen)
+* [Allgemeine Einstellungen](https://github.com/retconx/optigdt/wiki/Allgemeine-Einstellungen)
 
 * [GDT-Einstellungen](https://github.com/retconx/optigdt/wiki/GDT%E2%80%90Einstellungen)
 
