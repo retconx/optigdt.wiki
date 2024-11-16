@@ -91,7 +91,7 @@ Bearbeitet:
 ![OptimierungPdfHinzufügen2](https://github.com/retconx/optigdt/assets/97043467/1bc834e9-b1d0-410f-96cf-768f0d9edb0a)
 
 ### Optimierungen bearbeiten und entfernen
-Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann.
+Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann. "Test aus 6228-Zeile"-Optimierungen können zusätzlich dupliziert werden.
 
 ## 3. Speichern des Templates
 Durch Auswahl des Menüpunkts _Template -> Speichern_ werden sämtliche Optimierungen in einem Template (XML-Datei mit der Dateiendung .ogt) im Standard-Templateverzeichnis gespeichert. Dieses Verzeichnis muss zuvor in den [Optimierungs-Einstellungen](https://github.com/retconx/optigdt/wiki/Optimierungs%E2%80%90Einstellungen) festgelegt werden. Vor dem Speichern müssen im unteren Bereich des OptiGDT-Fensters die _Template-Infos_ ausgefüllt bzw. vervollständigt werden:
