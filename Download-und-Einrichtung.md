@@ -7,7 +7,9 @@ https://github.com/retconx/optigdt/releases/download/v2.11.1/OptiGDT.zip
 ## MacOS
 https://github.com/retconx/optigdt/releases/download/v2.11.1/OptiGDT.app.zip
 ## Linux
-https://github.com/retconx/optigdt/releases/download/v2.11.1/OptiGDT.tar.xz
+https://github.com/retconx/optigdt/releases/download/v2.11.1/OptiGDT_ARM64.tar.gz
+
+https://github.com/retconx/optigdt/releases/download/v2.11.1/OptiGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
@@ -19,7 +21,9 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann OptiGDT als ausführbare Datei "optigdt" gestartet werden.
+1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
+2. Je nach Prozessorarchitektur OptiGDT_ARM64.tar.gz bzw. OptiGDT_x86_64.tar.gz herunterladen und in einem beliebigen Verzeichnis entpacken.
+3. Der entpackte Ordner enthält die ausführbare Datei optigdt.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
