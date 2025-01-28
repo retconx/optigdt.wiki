@@ -52,9 +52,14 @@ Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) 
 <br />Unter _6228-Erkennung_ wird im ersten Schritt die entsprechende 6228-Zeile über das Auswahlfeld ausgewählt. Anschließend werden die Ergebnisse der Zeile, die meist durch eine unterschiedliche Anzahl von Leerzeichen voneinander getrennt sind, in Spalten eingeteilt. Dazu müssen im Textfeld _Trennzeichen_ ein oder mehrere Trennzeichen möglichst in Form eines regulären Ausdrucks angegeben werden. In den Spalten-Aufteilungsfeldern kann das Ergebnis der Aufteilung in Echtzeit überprüft werden. Der reguläre Ausdruck sollte so gewählt werden, dass eine Spalte eine eindeutige Bezeichnung, die in keiner anderen 6228-Zeile der GDT-Datei vorkommen darf, und eine andere Spalte dass gewünschte Ergebnis enthält. In den Textfeldern _Erkennungstext_ und _Erkennungsspalte_ können der eindeutige Erkennugstext sowie die Spalte, in der sich dieser befindet, angegeben werden. In den Spalten-Aufteilungsfeldern wird der Erkennungstext grün hinterlegt. Sobald die Erkennung eindeutig ist, wird dies durch Anzeige eines grünen Häkchens bei _Erkennung eindeutig_ angezeigt. Existiert kein Erkennungstext, mit dem di 6228-Zeile eindeutig innerhalb der GDT-Datei zu identifizieren ist, kann die Reihenfolge des Vorkommens des Erkennungstextes innerhalb der GDT-Datei zur Identifizierung verwendet werden. Gegebenenfalls wird die Nummer des Vorkommens im Textfeld _tes Vorkommen innerhalb der GDT-Datei_ angezeigt. Um diese Funktion zu nutzen, darf die Checkbox _Eindeutigkeit erzwingen_ nicht angehakt sein.
 <br />Im zweiten Schritt wird unter _Test-Definition_ der zukünftige Test definiert. Dafür ist die Angabe eines innerhalb der GDT-Datei eindeutigen Test-Idents, einer Testbezeichnung sowie einer Test-Einheit erforderlich. Das Test-Ergebnis ergibt sich aus der im Textfeld _Ergebnisspalte_ eingetragenen Spalte der ausgewählten 6228-Zeile (in den Spalten-Aufteilungsfeldern blau hinterlegt). In der bearbeiteten GDT-Datei wird der hinzugefügte Test farbig hinterlegt dargestellt.
 
-![OptimierungTestAus6228](https://github.com/user-attachments/assets/8ea4ef01-6573-43ea-b396-05f6a565502a)
+![testaus6228](https://github.com/user-attachments/assets/66829c55-67cb-4787-8669-fa626ed080c0)
 
 ![Screenshot 2023-12-31 074953](https://github.com/retconx/optigdt/assets/97043467/5bf8d0a2-2a1c-46bd-9433-704e62033b02)
+
+Über den Button _Ergebnis anpassen_ kann das aus der 6228-Zeile ausgelesene Test-Ergebnis für den Eintrag ins PVS angepasst werden. Zum Beispiel könnte die Ergebnisse _Ja_ und _Nein_ in _1_ und _0_ geändert werden.
+
+![testergebnisAnpassen](https://github.com/user-attachments/assets/b90b9a65-75a2-41a4-b2d2-a3623c1f17b0)
+
 
 ### g. Befund aus Test
 
