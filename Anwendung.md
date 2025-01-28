@@ -56,7 +56,7 @@ Mit dieser Funktion kann aus einem formatierten Ergebnistext (Feldkennung 6228) 
 
 ![Screenshot 2023-12-31 074953](https://github.com/retconx/optigdt/assets/97043467/5bf8d0a2-2a1c-46bd-9433-704e62033b02)
 
-Über den Button _Ergebnis anpassen_ kann das aus der 6228-Zeile ausgelesene Test-Ergebnis für den Eintrag ins PVS angepasst werden. Zum Beispiel könnte die Ergebnisse _Ja_ und _Nein_ in _1_ und _0_ geändert werden.
+Über den Button _Ergebnis anpassen..._ kann das aus der 6228-Zeile ausgelesene Test-Ergebnis für den Eintrag ins PVS angepasst werden. Zum Beispiel könnte die Ergebnisse _Ja_ und _Nein_ in _1_ und _0_ geändert werden.
 
 ![testergebnisAnpassen](https://github.com/user-attachments/assets/b90b9a65-75a2-41a4-b2d2-a3623c1f17b0)
 
