@@ -6,7 +6,7 @@ Vor der eigentlichen Nutzung von OptiGDT müssen die Templates (Optimierungs-„
 Über das Menü _Optimierung_ oder die Optimierungs-Buttons ganz rechts stehen die folgenden Optimierungen zur Verfügung:
 ### a. Zeile hinzufügen
 
-![OptimierungZeileHinzufuegen](https://github.com/user-attachments/assets/d75d237d-9c26-45b6-b13f-ff9fadebd261)
+![OptimierungZeileHinzufuegen](https://github.com/user-attachments/assets/cacf76ac-1890-434d-a3a6-498ca5d96300)
 
 Mit dieser Funktion wird der GDT-Datei eine Zeile hinzugefügt. Nach Angabe der Feldkennung kann der Inhalt festgelegt werden. Dieser kann entweder ein beliebiger feststehender Text oder der variable Inhalt einer anderen in der GDT-Datei vorkommenden Zeile sein. Letzteres wird in OptiGDT als _Variable_ bezeichnet. Über das Auswahlfeld _Verfügbare Feldkennungen/Inhalte_ kann eine Zeile der GDT-Datei ausgewählt werden, deren Inhalt als Text (_Button T_) oder Variable (_Button V_) in den Inhaltstext an beliebiger Position eingefügt werden kann. Eine Variable wird in der Form ${FKxxxx} eingetragen. Soll die hinzugefügte Zeile vor oder nach einer bestehenden Zeile erscheinen, kann dies in der Zeile _Einfügen vor/nach x. Vorkommen von Feldkennung xxxx_ festgelegt werden. Wird hier keine Feldkennung eingetragen, wird die hinzugefügte Zeile an das Ende der GDT-Datei gehängt. Nach Klick auf _Ok_ erscheint die hinzugefügte Zeile farbig hinterlegt in der bearbeiteten GDT-Datei.
 
