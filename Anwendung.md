@@ -144,3 +144,4 @@ Durch Klick auf den Button _Verzeichnisüberwachung starten_ wird OptiGDGT „sc
 ## Direkter Start der Verzeichnisüberwachung
 Sind alle notwendigen Templates angefertigt, kann OptiGDT direkt im Überwachungsmoduns gestartet werden. Hierzu dient das Programmstart-Argument _ue_.
 <br />Unter Windows empfiehlt sich, eine Verknüpfung der Datei „optigdt.exe“ zu erstellen, in deren Eigenschaften im Textfeld „Ziel“ das Argument _ue_, getrennt durch ein Leerzeichen, an den Programmpfad angefügt werden kann. Die Verknüpfung kann nun in das Verzeichnis „%ProgramData%\Microsoft\Windows\Start Menu\Programs\Startup“ kopiert werden, so dass die Verzeichnisüberwachung automatisch beim Start von Windows ausgeführt wird.
+[testlink](%ProgramData%\Microsoft\Windows\Start Menu\Programs\Startup)
