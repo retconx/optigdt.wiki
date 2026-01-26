@@ -99,7 +99,11 @@ Bearbeitet:
 
 <img alt="OptimierungTestAusGgb" src="https://github.com/user-attachments/assets/a2b36998-08d5-40a2-a611-65bdc153f679" />
 
-Die von einem externen Gerät gemessenen Körpergröße und Körpergewicht werden in der Regel über die Feldkennungen 3622 und 3623 per GDT an das PVS übertragen. Falls zusätzlich oder stattdessen eine Übertragung dieser Messwerte als Tests (Feldkennungen 84xx) erfolgen soll, ist dies mit dieser Optimierungsfunktion möglich. Falls sowohl die Körpergröße als auch das Körpergewicht übermittelt werden, berechnet OptiGDT zusätzlich den Body-Mass-Index (BMI) und erzeugt dafür ebenfalls einen Test. Im entsprechenden Dialogfenster müssen ein jeweils eindeutiger Test-Ident sowie eine beliebige Test-Bezeichnung eingetragen werden. Optional können für die erzeugten Tests die Größen-/ Gewichtseinheiten wunschgemäß angepasst (m/cm bzw. kg/g).<br />Durch Setzen der 
+Die von einem externen Gerät gemessenen Körpergröße und Körpergewicht werden in der Regel über die Feldkennungen 3622 und 3623 per GDT an das PVS übertragen. Falls zusätzlich oder stattdessen eine Übertragung dieser Messwerte als Tests (Feldkennungen 84xx) erfolgen soll, ist dies mit dieser Optimierungsfunktion möglich. Falls sowohl die Körpergröße als auch das Körpergewicht übermittelt werden, berechnet OptiGDT zusätzlich den Body-Mass-Index (BMI) und erzeugt dafür ebenfalls einen Test. Im entsprechenden Dialogfenster müssen ein jeweils eindeutiger Test-Ident sowie eine beliebige Test-Bezeichnung eingetragen werden. Optional können für die erzeugten Tests die Größen-/ Gewichtseinheiten wunschgemäß angepasst (m/cm bzw. kg/g).<br />Durch Setzen der Häkchen _löschen_ werden die Zeilen mit den Feldkennungen 3622 bzw. 3623 in optimierten GDT-Datei entfernt. In der bearbeiteten GDT-Datei werden die hinzugefügten Tests farbig hinterlegt dargestellt.
+
+Bearbeitet:
+<br />
+<img alt="OptimierungTestAusGgb2" src="https://github.com/user-attachments/assets/dd079b54-fd92-43f3-b375-3c03857b2045" />
 
 ### Optimierungen bearbeiten und entfernen
 Durch Klick mit der rechten Maustaste auf eine entsprechend gekennzeichnete bearbeitete GDT-Zeile erscheint ein Kontextmenü, über das die Optimierung bearbeitet oder entfernt werden kann. "Test aus 6228-Zeile"-Optimierungen können zusätzlich dupliziert werden.
