@@ -83,6 +83,11 @@ Bearbeitet:
 
 <img alt="OptimierungInhalteZusammenführen_2" src="https://github.com/user-attachments/assets/c0caaa5b-7479-4ceb-a7f7-c27a3e03ce9a" />
 
+<img alt="OptimierungInhalteZusammenführen_3" src="https://github.com/user-attachments/assets/1af30829-6464-43ca-86e9-bf6223048101" />
+
+<img alt="OptimierungInhalteZusammenführen_4" src="https://github.com/user-attachments/assets/232e7ac4-19c4-4262-9d47-4bb2e9ed3609" />
+
+
 ### i. PDF-Datei hinzufügen
 
 ![OptimierungPdfHinzufügen](https://github.com/user-attachments/assets/6b00941b-81f1-4bf5-887b-50de1261d344)
