@@ -73,14 +73,14 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ### h. Inhalte zusammenführen
 
-<img alt="OptimierungInhalteZusammenführen_1" src="https://github.com/user-attachments/assets/02907a7a-a2fa-4eaa-a16c-2e0e84e18b61" />
+<img alt="OptimierungInhalteZusammenführen_1" src="https://github.com/user-attachments/assets/6d84f8fb-614e-4980-923e-f8f884fdd1cb" />
 
 Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220). Über die Combobox _Zeichen einfügen_ kann zwischen den zusammengeführten Zeilen ein Leerzeichen (" "), ein Komma(", ") oder ein Strichpunkt ("; ") eingefügt werden. In der bearbeiteten GDT-Datei werden zusammengeführte Inhalte farbig hinterlegt dargestellt.
 
 ![Screenshot 2023-12-31 091530](https://github.com/retconx/optigdt/assets/97043467/4d7a0f1a-f288-4ca3-ba1d-72c715ad15ad)
 
 Bearbeitet:
-<br />![Screenshot 2023-12-31 091603](https://github.com/retconx/optigdt/assets/97043467/81354a40-8f82-4264-aa32-c43b7dbddafd)
+<img alt="OptimierungInhalteZusammenführen_2" src="https://github.com/user-attachments/assets/c0caaa5b-7479-4ceb-a7f7-c27a3e03ce9a" />
 
 ### i. PDF-Datei hinzufügen
 
