@@ -82,7 +82,7 @@ Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. E
 Bearbeitet:
 
 <img alt="OptimierungInhalteZusammenführen_2" src="https://github.com/user-attachments/assets/c0caaa5b-7479-4ceb-a7f7-c27a3e03ce9a" />
-<br />Ein weiteres Anwendungsbeispiel ist die Situation, in der der Befundtext in mehreren, in der Regel unübersichtlich formatierten 6228-Zeilen übertragen wird. Diese Zeilen können unter optionaler Definition einer Beginn- und Ende-Zeile zusammengeführt und in einer neuen Feldkennung (z. B. 6220) an das PVS übertagen werden. Die Definition einer Beginn- oder Ende-Zeile erfordert jeweils die Angabe der Feldkennung und eines innerhalb der GDT-Datei eindeutigen Inhalts (Regulärer Ausdruck möglich). Durch Setzen der Häkchen _Inkludiert_ wird die jeweilige Begrenzungszeile in die Zusammenführung einbezogen.
+<br /><br />Ein weiteres Anwendungsbeispiel ist die Situation, in der der Befundtext in mehreren, in der Regel unübersichtlich formatierten 6228-Zeilen übertragen wird. Diese Zeilen können unter optionaler Definition einer Beginn- und Ende-Zeile zusammengeführt und in einer neuen Feldkennung (z. B. 6220) an das PVS übertagen werden. Die Definition einer Beginn- oder Ende-Zeile erfordert jeweils die Angabe der Feldkennung und eines innerhalb der GDT-Datei eindeutigen Inhalts (Regulärer Ausdruck möglich). Durch Setzen der Häkchen _Inkludiert_ wird die jeweilige Begrenzungszeile in die Zusammenführung einbezogen.
 
 
 <img alt="OptimierungInhalteZusammenführen_3" src="https://github.com/user-attachments/assets/1af30829-6464-43ca-86e9-bf6223048101" />
