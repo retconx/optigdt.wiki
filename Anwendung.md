@@ -73,7 +73,7 @@ Mit dieser Funktion kann eine individuelle Befundzeile (Feldkennung 6220) erzeug
 
 ### h. Inhalte zusammenführen
 
-<img alt="OptimierungInhalteZusammenführen_1" src="https://github.com/user-attachments/assets/6d84f8fb-614e-4980-923e-f8f884fdd1cb" />
+<img alt="OptimierungInhalteZusammenführen_1" src="https://github.com/user-attachments/assets/823be402-c25d-47d3-90fe-daef981171a8" />
 
 Mit dieser Funktion können Inhalte einer Feldkennung zusammengeführt werden. Ein Anwendungsbeispiel sind die Entfernung ungewünschter Zeilenumbrüche von ins PVS übermittelten Befundtexten (Feldkennung 6220). Über die Combobox _Zeichen einfügen_ kann zwischen den zusammengeführten Zeilen ein Leerzeichen (" "), ein Komma(", ") oder ein Strichpunkt ("; ") eingefügt werden. In der bearbeiteten GDT-Datei werden zusammengeführte Inhalte farbig hinterlegt dargestellt.
 
