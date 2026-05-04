@@ -9,7 +9,7 @@ https://github.com/retconx/optigdt/releases/download/v2.16.3/OptiGDT.app.zip
 ## Linux
 https://github.com/retconx/optigdt/releases/download/v2.16.3/OptiGDT_ARM64.tar.gz
 
-https://github.com/retconx/optigdt/releases/download/v2.16.3/OptiGDT_x86_64.tar.gz - _demnächst verfügbar_
+https://github.com/retconx/optigdt/releases/download/v2.16.3/OptiGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
