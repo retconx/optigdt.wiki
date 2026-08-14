@@ -3,13 +3,13 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/optigdt/releases/download/v2.16.4/OptiGDT.zip
+https://github.com/retconx/optigdt/releases/download/v2.16.5/OptiGDT.zip
 ## MacOS
-https://github.com/retconx/optigdt/releases/download/v2.16.4/OptiGDT.app.zip
+https://github.com/retconx/optigdt/releases/download/v2.16.5/OptiGDT.app.zip
 ## Linux
-https://github.com/retconx/optigdt/releases/download/v2.16.4/OptiGDT_ARM64.tar.gz
+https://github.com/retconx/optigdt/releases/download/v2.16.5/OptiGDT_ARM64.tar.gz
 
-https://github.com/retconx/optigdt/releases/download/v2.16.4/OptiGDT_x86_64.tar.gz
+https://github.com/retconx/optigdt/releases/download/v2.16.5/OptiGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
